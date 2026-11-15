@@ -5,7 +5,7 @@
 // cargo bench --bench db_benchmarks
 
 use criterion::{criterion_group, criterion_main, Criterion};
-use rand::Rng;
+use rand::RngExt;
 use screenpipe_db::{AudioDevice, ContentType, DatabaseManager, DeviceType, OcrEngine};
 use std::sync::Arc;
 use tokio::runtime::Runtime;

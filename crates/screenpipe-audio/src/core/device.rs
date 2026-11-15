@@ -208,7 +208,7 @@ where
                 }
 
                 // Add some jitter to prevent synchronized retries
-                use rand::{rng, Rng};
+                use rand::{rng, RngExt};
                 let jitter = rng().random_range(0..=50) as u64;
                 let delay = std::time::Duration::from_millis(delay_ms + jitter);
 

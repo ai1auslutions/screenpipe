@@ -7,7 +7,7 @@
 //! Produces audio signals that approximate different conditions without needing
 //! real recordings or external APIs. Used by `vad_benchmark.rs` for CI tests.
 
-use rand::Rng;
+use rand::RngExt;
 use std::f32::consts::PI;
 
 /// Sample rate for all generated audio (matches screenpipe pipeline).
