@@ -236,7 +236,7 @@ mod tests {
 
     /// Generate white noise (broadband = speech-like spectrum).
     fn white_noise(num_samples: usize, amplitude: f32) -> Vec<f32> {
-        use rand::Rng;
+        use rand::RngExt;
         let mut rng = rand::rng();
         (0..num_samples)
             .map(|_| amplitude * (rng.random::<f32>() * 2.0 - 1.0))
